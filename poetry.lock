@@ -951,14 +951,14 @@ files = [
 
 [[package]]
 name = "currencyconverter"
-version = "0.18.23"
+version = "0.18.24"
 description = "A currency converter using the European Central Bank data."
 optional = false
 python-versions = ">=3.9"
 groups = ["main"]
 files = [
-    {file = "currencyconverter-0.18.23-py3-none-any.whl", hash = "sha256:c99e4f9c7311662e8270dd4451d101de7b43e3b4e770c20870c41975fb4a4d4f"},
-    {file = "currencyconverter-0.18.23.tar.gz", hash = "sha256:6a6546e7aacf9478d4ff129e95ba1bea5e90987db56daca99985cf84d4e88a7a"},
+    {file = "currencyconverter-0.18.24-py3-none-any.whl", hash = "sha256:9d8d60e798b76d1c615fbec3f86885f00e38c242465ccc21578526560fc897d6"},
+    {file = "currencyconverter-0.18.24.tar.gz", hash = "sha256:d493d0c792abbde9c610e8603ea600a2d4085715c324c0bc2de7d433c90e3329"},
 ]
 
 [[package]]
@@ -4604,4 +4604,4 @@ briefcase = ["asgiref", "toga"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.13,<3.14"
-content-hash = "6068720b9c19a35bd256eb05729cec41482aa0e1d5b40d98f9b37c53b583b9ad"
+content-hash = "480192d2b79b010773dae3694a229002185d37b077bfd8f1ca89f480de73a83b"
