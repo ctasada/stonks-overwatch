@@ -1337,13 +1337,13 @@ zstd = ["zstandard (>=0.18.0)"]
 
 [[package]]
 name = "ibind"
-version = "0.2.2"
+version = "0.2.3"
 description = "IBind is a REST and WebSocket client library for Interactive Brokers Client Portal Web API."
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "ibind-0.2.2.tar.gz", hash = "sha256:91351290bcffa9aa6c1018a58146cf66dfe8835c239b8228e7b2bf34ef37e697"},
+    {file = "ibind-0.2.3.tar.gz", hash = "sha256:3fa7ae921981d075162a4b184b9d41e40c40a438994669dccd426eefa753a613"},
 ]
 
 [package.dependencies]
@@ -4604,4 +4604,4 @@ briefcase = ["asgiref", "toga"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.13,<3.14"
-content-hash = "6068720b9c19a35bd256eb05729cec41482aa0e1d5b40d98f9b37c53b583b9ad"
+content-hash = "c2418f40b75f4d012775cf513f0cf0a0a6fa609340e35193b5411d6cfab01fad"
