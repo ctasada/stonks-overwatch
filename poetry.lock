@@ -3276,14 +3276,14 @@ typing-extensions = ">=4.15.0"
 
 [[package]]
 name = "pyotp"
-version = "2.10.0"
+version = "2.12.5"
 description = "Python One Time Password Library"
 optional = false
-python-versions = ">=3.8"
+python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "pyotp-2.10.0-py3-none-any.whl", hash = "sha256:1df2f6a1bcc3bb0716172a5215ddc2f8c7c7fd26a13df9927d52e1746934836c"},
-    {file = "pyotp-2.10.0.tar.gz", hash = "sha256:d01e9703443616b03c57c700b5cbffd56a1f929c1b0f8f03131bc78c1fca9d3f"},
+    {file = "pyotp-2.12.5-py3-none-any.whl", hash = "sha256:c1048a63b47a22bf59baa322f7799f0cac8fcf509d411fd1ca92dce0b087c827"},
+    {file = "pyotp-2.12.5.tar.gz", hash = "sha256:523736bbde58bfed2dc08876dbd58fceca051bf8f48ca553063b73f033cda54c"},
 ]
 
 [package.extras]
@@ -4624,4 +4624,4 @@ briefcase = ["asgiref", "toga"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.13,<3.14"
-content-hash = "a13763b38f8c38d63f5acfd4610e8c3fa7591c15968161de6c54bb68159e2909"
+content-hash = "aa4cb15ad0dfab672d15416ed206c4521f946ec2e00b2e262f56140758d1567b"
