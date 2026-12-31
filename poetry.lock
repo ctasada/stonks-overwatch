@@ -1126,6 +1126,23 @@ mac_alias = ">=2.0.1"
 badge-icons = ["pyobjc-framework-Quartz (>=3.0.4)"]
 
 [[package]]
+name = "dotnet-webview2-winforms"
+version = "1.0.4443.33"
+description = "Python.NET bindings to the Microsoft.Web.WebView2 Winforms component"
+optional = true
+python-versions = ">=3.11"
+groups = ["main"]
+markers = "sys_platform == \"win32\" and extra == \"briefcase\""
+files = [
+    {file = "dotnet_webview2_winforms-1.0.4443.33-py3-none-win32.whl", hash = "sha256:91f637a5c112ceaee06e6a7405c656e6637ce882327b714203b455395b1c2f54"},
+    {file = "dotnet_webview2_winforms-1.0.4443.33-py3-none-win_amd64.whl", hash = "sha256:15dfb6a8e760e3454194543237c77df9920b0d64db2cb82a3c31642427966bd0"},
+    {file = "dotnet_webview2_winforms-1.0.4443.33-py3-none-win_arm64.whl", hash = "sha256:f75b9b720b104f43ff664030efa4e88c81ea3872cc76068fef668e532aa7d767"},
+]
+
+[package.dependencies]
+pythonnet = ">=3.0.0"
+
+[[package]]
 name = "ds-store"
 version = "1.3.2"
 description = "Manipulate Finder .DS_Store files from Python"
@@ -3801,15 +3818,15 @@ files = [
 
 [[package]]
 name = "rubicon-objc"
-version = "0.5.4"
+version = "0.6.0"
 description = "A bridge between an Objective C runtime environment and Python."
 optional = true
-python-versions = ">=3.10"
+python-versions = ">=3.11"
 groups = ["main"]
 markers = "(sys_platform == \"darwin\" or sys_platform == \"ios\") and extra == \"briefcase\""
 files = [
-    {file = "rubicon_objc-0.5.4-py3-none-any.whl", hash = "sha256:f7c755388d5709d7079152892137b13bcc6b4bdd796c9f0d9b3a1eb5bea715c4"},
-    {file = "rubicon_objc-0.5.4.tar.gz", hash = "sha256:9ba5eb203df2b2e6c7f2d93f671b583ef5ea0f61b17a3ff44cd9c68673ad7916"},
+    {file = "rubicon_objc-0.6.0-py3-none-any.whl", hash = "sha256:0b6f34a3c057ba508644a38c397b5307080f9d9cf516dad6d875e4f44c930422"},
+    {file = "rubicon_objc-0.6.0.tar.gz", hash = "sha256:431dca8a20eaf7d0a8fb553b1f5f16db7afbe8839d6843f16253ea2a5151f264"},
 ]
 
 [[package]]
@@ -3978,147 +3995,150 @@ files = [
 
 [[package]]
 name = "toga"
-version = "0.5.6"
+version = "0.6.0"
 description = "A Python native, OS native GUI toolkit."
 optional = true
-python-versions = ">=3.10"
+python-versions = ">=3.11"
 groups = ["main"]
 markers = "extra == \"briefcase\""
 files = [
-    {file = "toga-0.5.6-py3-none-any.whl", hash = "sha256:5928f5302976e86993e4307d9a20676e48880739ae948263b4d664db0c6afd8a"},
-    {file = "toga-0.5.6.tar.gz", hash = "sha256:9fd092e98a9ab9eb46ac34b13814ab2a25067b35191cd186038715f858508c30"},
+    {file = "toga-0.6.0-py3-none-any.whl", hash = "sha256:785e8281990e7f0e8b398805ee44b45d2e4113b3e59ab89471f25634b1410db0"},
+    {file = "toga-0.6.0.tar.gz", hash = "sha256:7161f17f3584f505c9f2239b05819254c091285f14c91a10a367d455d1cf523d"},
 ]
 
 [package.dependencies]
-toga-android = {version = "0.5.6", markers = "sys_platform == \"android\""}
-toga-cocoa = {version = "0.5.6", markers = "sys_platform == \"darwin\""}
-toga-gtk = {version = "0.5.6", markers = "sys_platform == \"linux\" or \"freebsd\" in sys_platform"}
-toga-iOS = {version = "0.5.6", markers = "sys_platform == \"ios\""}
-toga-web = {version = "0.5.6", markers = "sys_platform == \"emscripten\""}
-toga-winforms = {version = "0.5.6", markers = "sys_platform == \"win32\""}
+toga-android = {version = "0.6.0", markers = "sys_platform == \"android\""}
+toga-cocoa = {version = "0.6.0", markers = "sys_platform == \"darwin\""}
+toga-gtk = {version = "0.6.0", markers = "sys_platform == \"linux\" or \"freebsd\" in sys_platform"}
+toga-iOS = {version = "0.6.0", markers = "sys_platform == \"ios\""}
+toga-web = {version = "0.6.0", markers = "sys_platform == \"emscripten\""}
+toga-winforms = {version = "0.6.0", markers = "sys_platform == \"win32\""}
 
 [[package]]
 name = "toga-android"
-version = "0.5.6"
+version = "0.6.0"
 description = "An Android backend for the Toga widget toolkit."
 optional = true
-python-versions = ">=3.10"
+python-versions = ">=3.11"
 groups = ["main"]
 markers = "sys_platform == \"android\" and extra == \"briefcase\""
 files = [
-    {file = "toga_android-0.5.6-py3-none-any.whl", hash = "sha256:3588fd81cf2862066c87bbdb19294bd76c0ef85b6bf456f82ff12d2c23e950cc"},
-    {file = "toga_android-0.5.6.tar.gz", hash = "sha256:78acec23cb4a218df035a19c1db6e481e44b626bbcf999d5f0f3fa94c98b8b30"},
+    {file = "toga_android-0.6.0-py3-none-any.whl", hash = "sha256:f8755afdc043da2e9b0071b343c5a0a8d1bc7b62c66fc10e127de1183e86416e"},
+    {file = "toga_android-0.6.0.tar.gz", hash = "sha256:82cd85dea240e355822cbe55a8c1553d9fcaebfe5f404c9c00b393551a3d5ab1"},
 ]
 
 [package.dependencies]
-toga-core = "0.5.6"
+toga-core = "0.6.0"
 
 [[package]]
 name = "toga-cocoa"
-version = "0.5.6"
+version = "0.6.0"
 description = "A Cocoa (macOS) backend for the Toga widget toolkit."
 optional = true
-python-versions = ">=3.10"
+python-versions = ">=3.11"
 groups = ["main"]
 markers = "sys_platform == \"darwin\" and extra == \"briefcase\""
 files = [
-    {file = "toga_cocoa-0.5.6-py3-none-any.whl", hash = "sha256:0d5c4e62246b3361f438daa95870ae6d5b25f80302007fde745d60a2e194df3e"},
-    {file = "toga_cocoa-0.5.6.tar.gz", hash = "sha256:7073f2befdc05bd1530264b6bad8dc42e681370311c7120e74ea4f3af2aea7c5"},
+    {file = "toga_cocoa-0.6.0-py3-none-any.whl", hash = "sha256:521991085b2aad9210c5fffe565b3c947b8addb9438bac924d4ed3c2371fd7fb"},
+    {file = "toga_cocoa-0.6.0.tar.gz", hash = "sha256:c1d250e57da13171dc3c65e54aaeef5b3baef28f8185f0f404bcdb2e366627bc"},
 ]
 
 [package.dependencies]
 fonttools = ">=4.42.1,<5.0.0"
 packaging = ">=24.2"
-rubicon-objc = ">=0.5.1,<0.6.0"
-toga-core = "0.5.6"
+platformdirs = ">=4.1"
+rubicon-objc = ">=0.6.0,<0.7.0"
+toga-core = "0.6.0"
 
 [[package]]
 name = "toga-core"
-version = "0.5.6"
+version = "0.6.0"
 description = "A Python native, OS native GUI toolkit."
 optional = true
-python-versions = ">=3.10"
+python-versions = ">=3.11"
 groups = ["main"]
 markers = "(sys_platform == \"linux\" or sys_platform == \"win32\" or sys_platform == \"emscripten\" or sys_platform == \"darwin\" or sys_platform == \"ios\" or sys_platform == \"android\" or \"freebsd\" in sys_platform) and extra == \"briefcase\""
 files = [
-    {file = "toga_core-0.5.6-py3-none-any.whl", hash = "sha256:889e80e65825c1b4b13258737abeed9faebdf69ca1ae3898876b4f675815372e"},
-    {file = "toga_core-0.5.6.tar.gz", hash = "sha256:356ac36e4eb2943adcc26f47b4417cdd325e029c7551bfea4db5e7a14f171967"},
+    {file = "toga_core-0.6.0-py3-none-any.whl", hash = "sha256:121187a94d4117f34dd2ce50f1e3aa0dbc8064c2b6fe7a0011d5a0a104b95b9d"},
+    {file = "toga_core-0.6.0.tar.gz", hash = "sha256:4def2a038c956a733d1a2eb0c210c2f773241c1da749fb06875b6ec4a1170972"},
 ]
 
 [package.dependencies]
-travertino = "0.5.6"
+travertino = "0.6.0"
 
 [[package]]
 name = "toga-gtk"
-version = "0.5.6"
+version = "0.6.0"
 description = "A GTK backend for the Toga widget toolkit."
 optional = true
-python-versions = ">=3.10"
+python-versions = ">=3.11"
 groups = ["main"]
 markers = "(sys_platform == \"linux\" or \"freebsd\" in sys_platform) and extra == \"briefcase\""
 files = [
-    {file = "toga_gtk-0.5.6-py3-none-any.whl", hash = "sha256:fc761af4687dc2cebe676211258433696ba161d5f6443e2d0fc3453a1edb498e"},
-    {file = "toga_gtk-0.5.6.tar.gz", hash = "sha256:ebc399e78c97acef5950e5bc1ce6a08efb454f583620b6acbb99e1662cfffeb0"},
+    {file = "toga_gtk-0.6.0-py3-none-any.whl", hash = "sha256:db32f51be9279b385c3f6188afa7cc5b20107471a05e2b551a7586f044cb94c6"},
+    {file = "toga_gtk-0.6.0.tar.gz", hash = "sha256:b0e85ec2a169843918e863055df166fc2fac09a88388b52322c61f86a85abb2e"},
 ]
 
 [package.dependencies]
 packaging = "*"
+platformdirs = ">=4.1"
 pycairo = ">=1.17.0"
 pygobject = ">=3.55.1"
-toga-core = "0.5.6"
+toga-core = "0.6.0"
 
 [[package]]
 name = "toga-ios"
-version = "0.5.6"
+version = "0.6.0"
 description = "An iOS backend for the Toga widget toolkit."
 optional = true
-python-versions = ">=3.10"
+python-versions = ">=3.11"
 groups = ["main"]
 markers = "sys_platform == \"ios\" and extra == \"briefcase\""
 files = [
-    {file = "toga_ios-0.5.6-py3-none-any.whl", hash = "sha256:cf9671b42de256bbcb1b357dcf40a2a8b12d5a4103ce272d79bd07f3aaa2f13f"},
-    {file = "toga_ios-0.5.6.tar.gz", hash = "sha256:6e6fe98f30bc2c36e93400425d7aaca6f1af5b51275376d772e188dd48c3861d"},
+    {file = "toga_ios-0.6.0-py3-none-any.whl", hash = "sha256:81f6c5a6a425fe9c23ae490903afa71269c434010cf5e6c3c6a7b3d20d40072b"},
+    {file = "toga_ios-0.6.0.tar.gz", hash = "sha256:787e1c3466e90ac5eb5362749021d4c10cee186552ad5b4dd7f6efe0b278cfd8"},
 ]
 
 [package.dependencies]
 fonttools = ">=4.42.1,<5.0.0"
-rubicon-objc = ">=0.5.1,<0.6.0"
-toga-core = "0.5.6"
+rubicon-objc = ">=0.6.0,<0.7.0"
+toga-core = "0.6.0"
 
 [[package]]
 name = "toga-web"
-version = "0.5.6"
+version = "0.6.0"
 description = "A Web backend for the Toga widget toolkit."
 optional = true
-python-versions = ">=3.10"
+python-versions = ">=3.11"
 groups = ["main"]
 markers = "sys_platform == \"emscripten\" and extra == \"briefcase\""
 files = [
-    {file = "toga_web-0.5.6-py3-none-any.whl", hash = "sha256:daa57e4063827b33e49e8368b10b5194ce06fedaffb7247ba3c0d379181763b6"},
-    {file = "toga_web-0.5.6.tar.gz", hash = "sha256:dfbedd3e263baa1341847f17f1568dff3a91e06f840e3e2b6680c8b86cf82146"},
+    {file = "toga_web-0.6.0-py3-none-any.whl", hash = "sha256:6ac415c2a6a6e538887eef2ca3f7b05f97bfbed20b7f70f7055eca3c939be381"},
+    {file = "toga_web-0.6.0.tar.gz", hash = "sha256:f29ebff444405ff30ea493b57b9733234cf3731d8f32d40ac6b0e5d5b560f67d"},
 ]
 
 [package.dependencies]
-toga-core = "0.5.6"
+toga-core = "0.6.0"
 
 [[package]]
 name = "toga-winforms"
-version = "0.5.6"
+version = "0.6.0"
 description = "A Windows backend for the Toga widget toolkit using the WinForms API."
 optional = true
-python-versions = ">=3.10"
+python-versions = ">=3.11"
 groups = ["main"]
 markers = "sys_platform == \"win32\" and extra == \"briefcase\""
 files = [
-    {file = "toga_winforms-0.5.6-py3-none-win_amd64.whl", hash = "sha256:93cf515d0b1a31635718e3419d5fd1e4fba7cd19859c370e84f3e8f11ec6b362"},
-    {file = "toga_winforms-0.5.6-py3-none-win_arm64.whl", hash = "sha256:007b710f59c8fd9519e30af2af8610b82f4c5b6541fbc18310217831035cbbb8"},
-    {file = "toga_winforms-0.5.6.tar.gz", hash = "sha256:e4c788ce66d86a3cce8e8d1236e90d9ad02766d7c4af77416558e9e1ee7a76a1"},
+    {file = "toga_winforms-0.6.0-py3-none-any.whl", hash = "sha256:085803e48f355bca325a9dcfecf901b77c4c8fb460f7aae450358f69f47721b4"},
+    {file = "toga_winforms-0.6.0.tar.gz", hash = "sha256:280dfaa65ceac2a28d89345399ae6e1bc50810bb47f03432a88d2db7511e272f"},
 ]
 
 [package.dependencies]
+"dotnet-WebView2.WinForms" = ">=1.0.4078.44"
 pillow = ">=10.0.0"
+platformdirs = ">=4.1"
 pythonnet = ">=3.0.0"
-toga-core = "0.5.6"
+toga-core = "0.6.0"
 
 [[package]]
 name = "tomli"
@@ -4203,15 +4223,15 @@ files = [
 
 [[package]]
 name = "travertino"
-version = "0.5.6"
+version = "0.6.0"
 description = "A set of constants and base classes for describing user interface layouts."
 optional = true
-python-versions = ">=3.10"
+python-versions = ">=3.11"
 groups = ["main"]
 markers = "(sys_platform == \"linux\" or sys_platform == \"win32\" or sys_platform == \"emscripten\" or sys_platform == \"darwin\" or sys_platform == \"ios\" or sys_platform == \"android\" or \"freebsd\" in sys_platform) and extra == \"briefcase\""
 files = [
-    {file = "travertino-0.5.6-py3-none-any.whl", hash = "sha256:ebe7d196398bd48bea9a2acc8c095f5ecff1f1dc081d33b8040810ef9f93b0d9"},
-    {file = "travertino-0.5.6.tar.gz", hash = "sha256:9eafb6f7db785f7fde8a10054418288e67299094fe3dd4cb09ed9c7a96572791"},
+    {file = "travertino-0.6.0-py3-none-any.whl", hash = "sha256:76a6e78eb3553c7b7b5ec1ad0af4d458e650ca79a97086c17e363540cba88831"},
+    {file = "travertino-0.6.0.tar.gz", hash = "sha256:286e70d3e44c6bdfb0b1cb5eb6c336246bdbd253fe8b7fab71cc9ca4704e9c0d"},
 ]
 
 [[package]]
@@ -4624,4 +4644,4 @@ briefcase = ["asgiref", "toga"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.13,<3.14"
-content-hash = "a13763b38f8c38d63f5acfd4610e8c3fa7591c15968161de6c54bb68159e2909"
+content-hash = "6bd5803ba034ecd71d61ea157c5a1d3b570fe0c28f8140218a1be57942de4578"
