@@ -963,14 +963,14 @@ files = [
 
 [[package]]
 name = "degiro-connector"
-version = "3.0.36"
+version = "3.1.0"
 description = "This is yet another library to access Degiro's API."
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "degiro_connector-3.0.36-py3-none-any.whl", hash = "sha256:adadd5c8f7c42191108f9897b7b704c29b0a8cdf161b2b722acdc03cd4df97a0"},
-    {file = "degiro_connector-3.0.36.tar.gz", hash = "sha256:afadb5e71336b672e30b158fabe18945387701950382f0734856627c5956c8b0"},
+    {file = "degiro_connector-3.1.0-py3-none-any.whl", hash = "sha256:1d502443367257ec9fe6fb850e0cec774f71555079f5c871de1cdb83515fa0d3"},
+    {file = "degiro_connector-3.1.0.tar.gz", hash = "sha256:e72c5013689fec776fe60d6b3cc2b489ef7853e830625d72b9ffe73e8cf8bac4"},
 ]
 
 [package.dependencies]
@@ -4624,4 +4624,4 @@ briefcase = ["asgiref", "toga"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.13,<3.14"
-content-hash = "a13763b38f8c38d63f5acfd4610e8c3fa7591c15968161de6c54bb68159e2909"
+content-hash = "811ec948312507588587d98f98da1ce45e9538e4e8e05342a1d025ed500aec41"
